@@ -3,26 +3,26 @@
     "cu": {
       "ok": true,
       "source": "westmetall",
-      "rows": 8,
+      "rows": 7,
       "last": "2026-12-08"
     },
     "al": {
       "ok": true,
       "source": "westmetall",
-      "rows": 8,
+      "rows": 7,
       "last": "2026-12-08"
     },
     "zn": {
       "ok": true,
       "source": "westmetall",
-      "rows": 8,
+      "rows": 7,
       "last": "2026-12-08"
     }
   },
   "shfe": {
     "ok": true,
     "source": "shfe",
-    "rows": 224,
+    "rows": 168,
     "last": "2026-12-09"
   },
   "fx": {
@@ -33,7 +33,7 @@
   "ine": {
     "ok": true,
     "source": "ine",
-    "rows": 80,
+    "rows": 60,
     "last": "2026-12-09"
   },
   "intl": {
@@ -67,5 +67,5 @@
     "source": "SOFR, New York Fed",
     "last": "2026-12-07"
   },
-  "run_utc": "2026-12-09T00:52:49+00:00"
+  "run_utc": "2026-12-09T03:07:49+00:00"
 }
