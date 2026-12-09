@@ -3,45 +3,45 @@
     "cu": {
       "ok": true,
       "source": "westmetall",
-      "rows": 7,
-      "last": "2026-12-07"
+      "rows": 8,
+      "last": "2026-12-08"
     },
     "al": {
       "ok": true,
       "source": "westmetall",
-      "rows": 7,
-      "last": "2026-12-07"
+      "rows": 8,
+      "last": "2026-12-08"
     },
     "zn": {
       "ok": true,
       "source": "westmetall",
-      "rows": 7,
-      "last": "2026-12-07"
+      "rows": 8,
+      "last": "2026-12-08"
     }
   },
   "shfe": {
     "ok": true,
     "source": "shfe",
-    "rows": 168,
-    "last": "2026-12-08"
+    "rows": 224,
+    "last": "2026-12-09"
   },
   "fx": {
     "ok": true,
     "source": "ECB via frankfurter.dev",
-    "last": "2026-12-07"
+    "last": "2026-12-08"
   },
   "ine": {
     "ok": true,
     "source": "ine",
-    "rows": 60,
-    "last": "2026-12-08"
+    "rows": 80,
+    "last": "2026-12-09"
   },
   "intl": {
     "au": {
       "ok": true,
       "label": "LBMA gold",
       "source": "westmetall USD_ozt_London",
-      "last": "2026-12-07"
+      "last": "2026-12-08"
     },
     "ag": {
       "ok": true,
@@ -65,7 +65,7 @@
   "rates": {
     "ok": true,
     "source": "SOFR, New York Fed",
-    "last": "2026-12-04"
+    "last": "2026-12-07"
   },
-  "run_utc": "2026-12-08T05:56:32+00:00"
+  "run_utc": "2026-12-09T00:52:49+00:00"
 }

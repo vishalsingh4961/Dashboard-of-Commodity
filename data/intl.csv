@@ -550,6 +550,7 @@ date,price,source,series
 2026-12-07,3771.9,westmetall:USD_ozt_London,au
 2026-12-07,89.88999938964844,yahoo:BZ=F,sc
 2026-12-07,81.58999633789062,yahoo:CL=F,sc_2
-2026-12-08,46.02000045776367,yahoo:SI=F,ag
-2026-12-08,89.75,yahoo:BZ=F,sc
-2026-12-08,81.33999633789062,yahoo:CL=F,sc_2
+2026-12-08,45.375,yahoo:SI=F,ag
+2026-12-08,3782.5,westmetall:USD_ozt_London,au
+2026-12-08,90.58999633789062,yahoo:BZ=F,sc
+2026-12-08,82.11000061035156,yahoo:CL=F,sc_2
