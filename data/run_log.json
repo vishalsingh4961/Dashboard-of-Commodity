@@ -3,69 +3,69 @@
     "cu": {
       "ok": true,
       "source": "westmetall",
-      "rows": 7,
-      "last": "2026-12-08"
+      "rows": 8,
+      "last": "2026-12-09"
     },
     "al": {
       "ok": true,
       "source": "westmetall",
-      "rows": 7,
-      "last": "2026-12-08"
+      "rows": 8,
+      "last": "2026-12-09"
     },
     "zn": {
       "ok": true,
       "source": "westmetall",
-      "rows": 7,
-      "last": "2026-12-08"
+      "rows": 8,
+      "last": "2026-12-09"
     }
   },
   "shfe": {
     "ok": true,
     "source": "shfe",
-    "rows": 168,
-    "last": "2026-12-09"
+    "rows": 224,
+    "last": "2026-12-10"
   },
   "fx": {
     "ok": true,
     "source": "ECB via frankfurter.dev",
-    "last": "2026-12-08"
+    "last": "2026-12-09"
   },
   "ine": {
     "ok": true,
     "source": "ine",
-    "rows": 60,
-    "last": "2026-12-09"
+    "rows": 80,
+    "last": "2026-12-10"
   },
   "intl": {
     "au": {
       "ok": true,
       "label": "LBMA gold",
       "source": "westmetall USD_ozt_London",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     "ag": {
       "ok": true,
       "label": "COMEX silver",
       "source": "yahoo SI=F",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     "sc": {
       "ok": true,
       "label": "Brent",
       "source": "yahoo BZ=F",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     "sc_2": {
       "ok": true,
       "label": "WTI",
       "source": "yahoo CL=F",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     }
   },
   "rates": {
     "ok": true,
     "source": "SOFR, New York Fed",
-    "last": "2026-12-07"
+    "last": "2026-12-08"
   },
-  "run_utc": "2026-12-09T03:07:49+00:00"
+  "run_utc": "2026-12-10T05:07:50+00:00"
 }
