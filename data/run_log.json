@@ -3,19 +3,19 @@
     "cu": {
       "ok": true,
       "source": "westmetall",
-      "rows": 10,
+      "rows": 9,
       "last": "2026-12-11"
     },
     "al": {
       "ok": true,
       "source": "westmetall",
-      "rows": 10,
+      "rows": 9,
       "last": "2026-12-11"
     },
     "zn": {
       "ok": true,
       "source": "westmetall",
-      "rows": 10,
+      "rows": 9,
       "last": "2026-12-11"
     }
   },
@@ -67,5 +67,5 @@
     "source": "SOFR, New York Fed",
     "last": "2026-12-10"
   },
-  "run_utc": "2026-12-12T07:09:05+00:00"
+  "run_utc": "2026-12-12T09:02:33+00:00"
 }
