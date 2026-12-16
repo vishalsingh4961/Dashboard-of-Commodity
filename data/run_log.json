@@ -28,7 +28,7 @@
   "fx": {
     "ok": true,
     "source": "ECB via frankfurter.dev",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   "ine": {
     "ok": true,
@@ -41,7 +41,7 @@
       "ok": true,
       "label": "LBMA gold",
       "source": "westmetall USD_ozt_London",
-      "last": "2026-12-15"
+      "last": "2026-12-16"
     },
     "ag": {
       "ok": true,
@@ -65,7 +65,7 @@
   "rates": {
     "ok": true,
     "source": "SOFR, New York Fed",
-    "last": "2026-12-14"
+    "last": "2026-12-15"
   },
-  "run_utc": "2026-12-16T08:18:24+00:00"
+  "run_utc": "2026-12-16T22:15:30+00:00"
 }
