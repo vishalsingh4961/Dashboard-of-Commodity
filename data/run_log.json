@@ -22,18 +22,18 @@
   "shfe": {
     "ok": true,
     "source": "shfe",
-    "rows": 224,
+    "rows": 168,
     "last": "2026-12-29"
   },
   "fx": {
     "ok": true,
     "source": "ECB via frankfurter.dev",
-    "last": "2026-12-28"
+    "last": "2026-12-29"
   },
   "ine": {
     "ok": true,
     "source": "ine",
-    "rows": 80,
+    "rows": 60,
     "last": "2026-12-29"
   },
   "intl": {
@@ -41,31 +41,31 @@
       "ok": true,
       "label": "LBMA gold",
       "source": "westmetall USD_ozt_London",
-      "last": "2026-12-24"
+      "last": "2026-12-29"
     },
     "ag": {
       "ok": true,
       "label": "COMEX silver",
       "source": "yahoo SI=F",
-      "last": "2026-12-28"
+      "last": "2026-12-29"
     },
     "sc": {
       "ok": true,
       "label": "Brent",
       "source": "yahoo BZ=F",
-      "last": "2026-12-28"
+      "last": "2026-12-29"
     },
     "sc_2": {
       "ok": true,
       "label": "WTI",
       "source": "yahoo CL=F",
-      "last": "2026-12-28"
+      "last": "2026-12-29"
     }
   },
   "rates": {
     "ok": true,
     "source": "SOFR, New York Fed",
-    "last": "2026-12-24"
+    "last": "2026-12-28"
   },
-  "run_utc": "2026-12-29T01:24:43+00:00"
+  "run_utc": "2026-12-29T21:25:04+00:00"
 }
