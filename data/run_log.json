@@ -2,21 +2,21 @@
   "lme": {
     "cu": {
       "ok": true,
-      "source": "westmetall",
-      "rows": 6,
-      "last": "2026-12-30"
+      "source": "sina-3m (fallback, no cash price)",
+      "rows": 1,
+      "note": "westmetall: Westmetall: no price rows found (page layout may have changed)"
     },
     "al": {
       "ok": true,
-      "source": "westmetall",
-      "rows": 6,
-      "last": "2026-12-30"
+      "source": "sina-3m (fallback, no cash price)",
+      "rows": 1,
+      "note": "westmetall: Westmetall: no price rows found (page layout may have changed)"
     },
     "zn": {
       "ok": true,
-      "source": "westmetall",
-      "rows": 6,
-      "last": "2026-12-30"
+      "source": "sina-3m (fallback, no cash price)",
+      "rows": 1,
+      "note": "westmetall: Westmetall: no price rows found (page layout may have changed)"
     }
   },
   "shfe": {
@@ -40,8 +40,9 @@
     "au": {
       "ok": true,
       "label": "LBMA gold",
-      "source": "westmetall USD_ozt_London",
-      "last": "2026-12-30"
+      "source": "yahoo GC=F",
+      "last": "2026-12-31",
+      "note": "westmetall USD_ozt_London: Westmetall: no price rows found (page layout may have changed)"
     },
     "ag": {
       "ok": true,
@@ -67,5 +68,5 @@
     "source": "SOFR, New York Fed",
     "last": "2026-12-30"
   },
-  "run_utc": "2026-12-31T23:00:52+00:00"
+  "run_utc": "2027-01-01T21:24:26+00:00"
 }
